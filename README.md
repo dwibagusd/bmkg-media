@@ -1,5 +1,3 @@
-# Run and deploy your AI Studio app
-
 ## Proyek Website BMKG Media Center
 
 Website BMKG Media Center adalah proyek web untuk mendukung layanan informasi media BMKG, terutama pengajuan wawancara. Pengunjung dapat melihat informasi cuaca dan peringatan dini, membaca siaran pers, serta mengajukan permohonan wawancara melalui portal. Aplikasi juga menyediakan halaman login untuk pengelolaan layanan.
